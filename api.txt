@@ -1,0 +1,9 @@
+bitvec::BitVec
+bitvec::reset
+bitvec::resize
+bitvec::test
+bitvec::set
+bitvec::set_range
+bitvec::any_set
+bitvec::count_ones
+bitvec::ones
