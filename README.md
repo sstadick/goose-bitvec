@@ -30,7 +30,7 @@ iteration, not a port of its resizing or unequal-length set algebra. It keeps
 tail padding zero after every resize. No performance comparison with Mojo is
 claimed; see [benchmarks](bench/README.md) for measured comparisons.
 
-Requires Goose; tested with compiler `74c641c5ac6d762e57e3177678fe9dea414d042a`.
+Requires Goose; tested with compiler `855f1037a5ceee837ef270382ac8d26df47a7139`.
 Tests additionally need Python 3 and Clang. With goose-doc checked out next door:
 
 ```sh
