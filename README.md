@@ -30,7 +30,7 @@ iteration, not a port of its resizing or unequal-length set algebra. It keeps
 tail padding zero after every resize. No performance comparison with Mojo is
 claimed; see [benchmarks](bench/README.md) for measured comparisons.
 
-Requires Goose; tested with compiler `4602c98660676b2cb94bc9b06fec8c65b37fce92`.
+Requires Goose; tested with compiler `1838de45b8823cac6c3e02a431f0134012212d39`.
 A `checkfree` caller checks the code it executes, including unannotated callees
 and callbacks. Tests cover `count_ones` and `ones` from such a caller, and verify
 that an unproven callback access is rejected. This is not a blanket check-free
