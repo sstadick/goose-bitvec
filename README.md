@@ -4,6 +4,8 @@ Packed, CPU-local bit vectors in Goose. Storage is contiguous `u64` words,
 LSB-first within each word, with zero padding past the logical length. No native
 adapter or runtime package dependency is required.
 
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-bitvec/) · [API reference](https://sstadick.github.io/gooseverse/goose-bitvec/api/)**
+
 ```goose
 import std;
 import bitvec from "github.com/sstadick/goose-bitvec@main";
